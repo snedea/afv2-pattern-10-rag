@@ -1,0 +1,5 @@
+.DS_Store
+.context-foundry/
+node_modules/
+*.log
+.env
